@@ -102,7 +102,7 @@ function fetchEmails(imapConfig, options) {
 }
 
 const EmailReceiveNode = {
-  type: "emailReceive",
+  identifier: "emailReceive",
   displayName: "Email Receive",
   name: "emailReceive",
   group: ["communication"],

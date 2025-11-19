@@ -1,7 +1,7 @@
 const nodemailer = require("nodemailer");
 
 const EmailSendNode = {
-  type: "emailSend",
+  identifier: "emailSend",
   displayName: "Email Send",
   name: "emailSend",
   group: ["communication"],
