@@ -7,6 +7,19 @@ const EmailSendNode = {
   group: ["communication"],
   version: 1,
   description: "Send emails via SMTP",
+  ai: {
+    description: "Send emails via SMTP.",
+    useCases: [
+      "Send welcome email",
+      "Alert admin on failure"
+    ],
+    tags: ["email", "smtp", "send", "notification"],
+    rules: [
+      "Configure SMTP server correctly",
+      "Use HTML for rich content"
+    ],
+    complexityScore: 2
+  },
   icon: "file:icon-send.svg",
   color: "#EA4335",
   defaults: {

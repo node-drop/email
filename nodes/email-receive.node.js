@@ -108,6 +108,19 @@ const EmailReceiveNode = {
   group: ["communication"],
   version: 1,
   description: "Receive and read emails via IMAP",
+  ai: {
+    description: "Receive and read emails via IMAP.",
+    useCases: [
+      "Trigger on support email",
+      "Process incoming attachments"
+    ],
+    tags: ["email", "imap", "receive", "trigger"],
+    rules: [
+      "Use IMAP for retrieval",
+      "Polling interval matters"
+    ],
+    complexityScore: 2
+  },
   icon: "file:icon.svg",
   color: "#4285F4",
   defaults: {
